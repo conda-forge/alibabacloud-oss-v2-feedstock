@@ -1,5 +1,5 @@
 context:
-  version: "1.4.1"
+  version: "1.4.2"
 
 package:
   name: alibabacloud-oss-v2
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/aliyun/alibabacloud-oss-python-sdk-v2/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 5762a71185686bdb2d376e7b1e120bd279540ff4e363a9ace1d362bf06318066
+  sha256: 326ea2fbb92eed37fd1e70f752569792ee7c824b7324978af12d544a7b5db3b8
 
 build:
   noarch: python
